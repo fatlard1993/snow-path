@@ -1,0 +1,55 @@
+{
+	"variants": {
+		"type=bottom": [
+			{
+				"model": "snow-path-justfatlard:block/snow_path_slab"
+			},
+			{
+				"model": "snow-path-justfatlard:block/snow_path_slab",
+				"y": 90
+			},
+			{
+				"model": "snow-path-justfatlard:block/snow_path_slab",
+				"y": 180
+			},
+			{
+				"model": "snow-path-justfatlard:block/snow_path_slab",
+				"y": 270
+			}
+		],
+		"type=top": [
+			{
+				"model": "snow-path-justfatlard:block/snow_path_slab_top"
+			},
+			{
+				"model": "snow-path-justfatlard:block/snow_path_slab_top",
+				"y": 90
+			},
+			{
+				"model": "snow-path-justfatlard:block/snow_path_slab_top",
+				"y": 180
+			},
+			{
+				"model": "snow-path-justfatlard:block/snow_path_slab_top",
+				"y": 270
+			}
+		],
+		"type=double": [
+			{
+				"model": "snow-path-justfatlard:block/snow_path"
+			},
+			{
+				"model": "snow-path-justfatlard:block/snow_path",
+				"y": 90
+			},
+			{
+				"model": "snow-path-justfatlard:block/snow_path",
+				"y": 180
+			},
+			{
+				"model": "snow-path-justfatlard:block/snow_path",
+				"y": 270
+			}
+		]
+	}
+}

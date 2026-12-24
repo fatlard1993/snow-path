@@ -1,0 +1,13 @@
+{
+	"overview": [
+		"Right-click a snow block with a shovel for a path that falling snow never covers. Snowy villages have their streets of it."
+	],
+	"group": "The world",
+	"versions": {
+		"1.0.0": [
+			"Right-click a snow block with any shovel to flatten it into Snow Path. Snow never settles on it, and it stays a path even with a block put on top.",
+			"Snow Path Slabs: craft six from three paths in a row, or sneak and right-click a path with a shovel to halve it where it lies. The same on a slab moves it between the top and bottom of its block.",
+			"The streets of snowy villages are Snow Path, so they stay clear in a snowfall. Only villages in places nobody has been to yet: the ones already in your world keep the paths they have."
+		]
+	}
+}

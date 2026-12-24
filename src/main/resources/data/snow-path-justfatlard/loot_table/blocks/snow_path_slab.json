@@ -1,0 +1,56 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"condition": "minecraft:tool/can_silk_touch",
+							"modifier": {
+								"type": "minecraft:set_count",
+								"condition": {
+									"type": "minecraft:match_block",
+									"blocks": "snow-path-justfatlard:snow_path_slab",
+									"state": {
+										"type": "double"
+									}
+								},
+								"count": 2
+							},
+							"name": "snow-path-justfatlard:snow_path_slab"
+						},
+						{
+							"type": "minecraft:item",
+							"modifier": [
+								{
+									"type": "minecraft:set_count",
+									"count": 2
+								},
+								{
+									"type": "minecraft:set_count",
+									"condition": {
+										"type": "minecraft:match_block",
+										"blocks": "snow-path-justfatlard:snow_path_slab",
+										"state": {
+											"type": "double"
+										}
+									},
+									"count": 4
+								},
+								{
+									"type": "minecraft:explosion_decay"
+								}
+							],
+							"name": "minecraft:snowball"
+						}
+					]
+				}
+			]
+		}
+	],
+	"random_sequence": "snow-path-justfatlard:blocks/snow_path_slab"
+}

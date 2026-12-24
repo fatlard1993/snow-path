@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/template_cube_bottom_top_indented",
+	"textures": {
+		"particle": "minecraft:block/snow",
+		"bottom": "minecraft:block/snow",
+		"side": "snow-path-justfatlard:block/snow_path_side",
+		"top": "snow-path-justfatlard:block/snow_path_top"
+	}
+}

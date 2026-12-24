@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "snow-path-justfatlard",
+	"version": "${version}",
+	"name": "Snow Path",
+	"description": "A path you flatten into snow with a shovel, that falling snow never covers; snowy villages have their streets of it",
+	"authors": [
+		"justfatlard"
+	],
+	"contact": {
+		"homepage": "https://github.com/fatlard1993/snow-path",
+		"sources": "https://github.com/fatlard1993/snow-path",
+		"issues": "https://github.com/fatlard1993/snow-path/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/snow-path-justfatlard/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"justfatlard.snow_path.SnowPath"
+		]
+	},
+	"mixins": [
+		"snow-path-justfatlard.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=${loaderVersion}",
+		"fabric-api": "${fabricApiVersion}",
+		"minecraft": "${minecraftDependency}",
+		"java": ">=25",
+		"pandorical": ">=15.0.0"
+	},
+	"breaks": {
+		"pandorical": "<15.0.0"
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"modmenu.donate": "https://github.com/sponsors/fatlard1993"
+			}
+		}
+	}
+}

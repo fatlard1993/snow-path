@@ -1,0 +1,21 @@
+{
+	"variants": {
+		"": [
+			{
+				"model": "snow-path-justfatlard:block/snow_path"
+			},
+			{
+				"model": "snow-path-justfatlard:block/snow_path",
+				"y": 90
+			},
+			{
+				"model": "snow-path-justfatlard:block/snow_path",
+				"y": 180
+			},
+			{
+				"model": "snow-path-justfatlard:block/snow_path",
+				"y": 270
+			}
+		]
+	}
+}

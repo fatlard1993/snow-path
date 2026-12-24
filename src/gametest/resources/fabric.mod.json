@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "snow-path-gametest",
+	"version": "1.0.0",
+	"name": "Snow Path game tests",
+	"description": "What a shovel makes a path of, that snow stays off it, and which villages have it; and its pictures.",
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"justfatlard.snow_path.ShovelTests",
+			"justfatlard.snow_path.SnowfallTests",
+			"justfatlard.snow_path.VillageTests"
+		],
+		"fabric-client-gametest": [
+			"justfatlard.snow_path.Showcase"
+		]
+	},
+	"depends": {
+		"snow-path-justfatlard": "*",
+		"fabric-gametest-api-v1": "*",
+		"fabric-client-gametest-api-v1": "*"
+	}
+}
